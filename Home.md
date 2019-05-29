@@ -1,6 +1,6 @@
 ---------
 # 오픈소스를 활용한 python shooting game
-##PYGAME 라이브러리
+## PYGAME 라이브러리 사용
 ## 출처
 ### [출처]FORK한 프로젝트
    (https://github.com/FantasticChoi/Python_ShootingGame)
